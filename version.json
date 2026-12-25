@@ -1,6 +1,12 @@
 {
-  "version": "1.2.2",
-  "notes": "去掉紫色标题栏，无边框窗口，顶栏合并",
-  "downloadUrl": "https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "1dd001c955978e9d8887ba8f5ce236f3518afdfb307a2bf63517536c3653746c"
+  "version": "1.2.3",
+  "notes": "修复国内检查更新连不上：多镜像自动切换",
+  "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
+  "sha256": "acd3547549395b5ba8ebba249f34060ca14d05cea8d42a01b52c6ab3a80196cc",
+  "downloadUrls": [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
+    "https://cdn.jsdelivr.net/gh/xiangnanhai-111/whalio-agent-releases@main/whalio-agent-desktop.zip.b64",
+    "https://ghproxy.net/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
+    "https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64"
+  ]
 }
