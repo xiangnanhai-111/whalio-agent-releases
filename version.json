@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "notes": "v1.3.0 参照EC-WORK重做：新建任务、经营看板、数据连接器、AI Skills、自动化任务、知识库、经营监控",
+  "version": "1.4.0",
+  "notes": "v1.4.0 逐一修复19项审查问题并补齐网页版全部功能：平台筛选不串页、确认卡内嵌对话、真搜索、客服可切换发送、侧栏重组删网页版入口、补退货/FBA/结算/促销/进销存/系统管理/AI中心/移动端/工作流",
   "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "595883f49eb3223c12ae7b92e4165bf02510d74866835fc1cc01ffd93b196a55"
+  "sha256": "2a6b2f3d61f6f708342484f3768c34f3fee0d8c6f5aa1a651b0f47d69c1fb7c6"
 }
