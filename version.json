@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "notes": "v1.6.0 自动化规则引擎、审批中心、异常闭环、知识库RAG引用、结果导出日报、审计成本、自定义技能编排、安全护栏、套餐额度真扣减、移动端入口",
+  "version": "1.7.0",
+  "notes": "v1.7.0 产品结构定稿：对话采集清洗/本土化改写/定价试算/合规预检/草稿批量发布，商品草稿中心、多店铺看板、货源监控、履约预警、利润分析，多账号隔离、图片预处理、本地任务队列、版本回滚，额度三维度、网关页、异常回执中心",
   "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "2444283987e727a0191afdadb3f895cc18dae3f3b76d41c5a5c6d7855fc06a9c"
+  "sha256": "e6b7c32624364c35e4179da8b4fa97cf7fc4e734674524ce4581a578f1344da7"
 }
