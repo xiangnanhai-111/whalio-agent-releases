@@ -1,12 +1,6 @@
 {
-  "version": "1.2.3",
-  "notes": "修复国内检查更新连不上：多镜像自动切换",
-  "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64?t=v123",
-  "sha256": "9dfa0868607f70a834a475e9ca4f5f77995e4dfb3252d555aa3ea8e07c4f7c17",
-  "downloadUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64?t=v123",
-    "https://cdn.jsdelivr.net/gh/xiangnanhai-111/whalio-agent-releases@main/whalio-agent-desktop.zip.b64",
-    "https://ghproxy.net/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64?t=v123",
-    "https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64"
-  ]
+  "version": "1.2.4",
+  "notes": "整窗一体去掉外圈，背景统一像Codex；桌面图标同步蓝鲸图标",
+  "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
+  "sha256": "728cf7903db4b9a4178602ae74fa40ea17d6109e7ecc7bec37a75db85723a778"
 }
