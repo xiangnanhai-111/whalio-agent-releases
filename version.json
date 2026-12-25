@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "notes": "v1.2.1 全页面圆角，蓝鲸图标去掉白底只留蓝色部分",
+  "version": "1.2.2",
+  "notes": "去掉紫色标题栏，无边框窗口，顶栏合并",
   "downloadUrl": "https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "c8ca0043fb68dab82a8f8972cd86a64f889f7aadec2073f594bf8fb6f1b9020f"
+  "sha256": "1dd001c955978e9d8887ba8f5ce236f3518afdfb307a2bf63517536c3653746c"
 }
