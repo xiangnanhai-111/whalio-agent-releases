@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "notes": "v1.4.1 修复柱状图3px、快捷任务串会话、等确认取消、客服同步、筛选空状态、广告ROAS/ACOS重算及残留项",
+  "version": "1.5.0",
+  "notes": "v1.5.0 真实写操作工具层+分级审批、工具调用循环、每日汇率、智谱翻译、1688数据源、多轮上下文澄清、可编辑计划、任务状态机与批量导入；无平台授权时明确回执不假装成功",
   "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "99238e6f9929ad2f0035c024ccae32d37609b0777c358fdeed257ffda5eb3b9f"
+  "sha256": "9ad636f3c2be823ea1b9f5214b98f15e905071e6c6e233ee6c5dfe0c360776f3"
 }
