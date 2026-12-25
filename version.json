@@ -1,6 +1,6 @@
 {
-  "version": "1.2.4",
-  "notes": "整窗一体去掉外圈，背景统一像Codex；桌面图标同步蓝鲸图标",
+  "version": "1.2.5",
+  "notes": "修复更新包混入多余文件导致更新失败；整窗一体无外圈，桌面图标同步蓝鲸",
   "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "728cf7903db4b9a4178602ae74fa40ea17d6109e7ecc7bec37a75db85723a778"
+  "sha256": "bd4083c08b2d462e9f9766514121bc34edebb9108e19df9c4c29f5b65a241951"
 }
