@@ -2,5 +2,5 @@
   "version": "1.1.0",
   "notes": "v1.1.0：新增自动更新，左下角点「检查更新」即可升级；配置和智谱 Key 不会丢。",
   "downloadUrl": "https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "2583dd14efbeb103b8070fefecd20631cd07cff0c4f470defb62f600abe08964"
+  "sha256": "7d245f9866a997f63a8c98c56da7a03d698026dea0551ae4f2046a1301f57dfc"
 }
