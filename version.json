@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "notes": "v1.7.0 产品结构定稿：对话采集清洗/本土化改写/定价试算/合规预检/草稿批量发布，商品草稿中心、多店铺看板、货源监控、履约预警、利润分析，多账号隔离、图片预处理、本地任务队列、版本回滚，额度三维度、网关页、异常回执中心",
+  "version": "1.8.0",
+  "notes": "v1.8.0 桌面端玻璃拟态：Apple风格全站视觉升级（蓝白银灰玻璃卡片/iPhone圆角/微交互），Windows桌面窗口亚克力材质透光，Agent工作区/驾驶舱/商品等19类页面统一玻璃设计系统；含第四阶段多租户/套餐用量/审批防自批基础",
   "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "e6b7c32624364c35e4179da8b4fa97cf7fc4e734674524ce4581a578f1344da7"
+  "sha256": "6fa257f18a51955e97c71495a938f63c346bac1470820b340a97cae05eb5602f"
 }
