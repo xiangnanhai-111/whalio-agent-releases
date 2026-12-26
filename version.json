@@ -1,6 +1,6 @@
 {
-  "version": "1.8.1",
-  "notes": "v1.8.1 热修复：补齐运行时文件（security/agent/store/identity/billing/erp-adapter），修复旧版更新后 Cannot find module 启动崩溃；updater 增加运行时文件整包拒绝防部分更新",
+  "version": "1.8.2",
+  "notes": "v1.8.2 UI回退v1.7视觉（去除玻璃拟态/亚克力）；更新包改平铺结构修复文件落位；补齐运行时文件防启动崩溃；Electron44/SQLite就绪（桌面SQLite需新安装包）",
   "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "33443275c7a4115a9026b4c5c35cb0348fc77af84a4b4db15303876ef037e978"
+  "sha256": "7f5b30d51cea76ca91bd04e0c61ee2a7de69ab81d2d3e1e708bfc4e9ac2145a6"
 }
