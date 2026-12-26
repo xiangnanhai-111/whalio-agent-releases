@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
-  "notes": "v1.8.0 桌面端玻璃拟态：Apple风格全站视觉升级（蓝白银灰玻璃卡片/iPhone圆角/微交互），Windows桌面窗口亚克力材质透光，Agent工作区/驾驶舱/商品等19类页面统一玻璃设计系统；含第四阶段多租户/套餐用量/审批防自批基础",
+  "version": "1.8.1",
+  "notes": "v1.8.1 热修复：补齐运行时文件（security/agent/store/identity/billing/erp-adapter），修复旧版更新后 Cannot find module 启动崩溃；updater 增加运行时文件整包拒绝防部分更新",
   "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/xiangnanhai-111/whalio-agent-releases/main/whalio-agent-desktop.zip.b64",
-  "sha256": "6fa257f18a51955e97c71495a938f63c346bac1470820b340a97cae05eb5602f"
+  "sha256": "33443275c7a4115a9026b4c5c35cb0348fc77af84a4b4db15303876ef037e978"
 }
